@@ -1,0 +1,76 @@
+{
+    "camera_left": {
+        "appsink_max_buffers": 2,
+        "device": "/dev/video0",
+        "do_timestamp": true,
+        "framerate_den": 1,
+        "framerate_num": 30,
+        "height": 1536,
+        "io_mode": "mmap",
+        "name": "left",
+        "source_format": "UYVY",
+        "width": 1920
+    },
+    "camera_right": {
+        "appsink_max_buffers": 2,
+        "device": "/dev/video2",
+        "do_timestamp": true,
+        "framerate_den": 1,
+        "framerate_num": 30,
+        "height": 1536,
+        "io_mode": "mmap",
+        "name": "right",
+        "source_format": "UYVY",
+        "width": 1920
+    },
+    "capture": {
+        "continuous_jpeg_quality": 90,
+        "initial_capture_id": 0,
+        "last_capture_id": 225,
+        "left_prefix": "left",
+        "left_subdir": "left",
+        "manual_png_compression": 3,
+        "metadata_subdir": "meta",
+        "output_root": "./capture_img",
+        "persist_last_capture_id": true,
+        "right_prefix": "right",
+        "right_subdir": "right",
+        "save_metadata_json": true,
+        "save_queue_max_size": 32
+    },
+    "display": {
+        "frame_gap": 8,
+        "show_help_overlay": true,
+        "show_status_bar": true,
+        "status_bar_height": 74,
+        "window_height": 900,
+        "window_name": "dual_cam_cap",
+        "window_width": 1600
+    },
+    "platform": {
+        "enable_nvvidconv": true,
+        "nvvidconv_flip_method": 0,
+        "pipeline_backend": "jetson_orin",
+        "use_bgrx_path": true
+    },
+    "preview": {
+        "enabled": true,
+        "height": 768,
+        "use_cuda_if_available": true,
+        "width": 960
+    },
+    "runtime": {
+        "mode": 2,
+        "preview_fps_limit": 30,
+        "pull_timeout_ms": 100,
+        "queue_size": 8,
+        "stats_interval_sec": 2
+    },
+    "sync": {
+        "drop_unsynced_frames": true,
+        "log_all_matches": false,
+        "max_delta_ms": 5.0,
+        "require_valid_pts": true,
+        "strict_monotonic_pts": true
+    }
+}

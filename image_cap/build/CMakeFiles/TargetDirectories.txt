@@ -1,0 +1,3 @@
+/media/nvidia/ssd/zq/StereoFisheyeCapture/image_cap_project_final/build/CMakeFiles/dual_cam_cap.dir
+/media/nvidia/ssd/zq/StereoFisheyeCapture/image_cap_project_final/build/CMakeFiles/edit_cache.dir
+/media/nvidia/ssd/zq/StereoFisheyeCapture/image_cap_project_final/build/CMakeFiles/rebuild_cache.dir
